@@ -1,6 +1,6 @@
 # Notes
 
-## Creating Player Character
+## Issue #3: Creating Player Character
 
 ### References
 - [Godot Docs - 2D Movement Overview](https://docs.godotengine.org/en/stable/tutorials/2d/2d_movement.html)
