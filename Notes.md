@@ -44,3 +44,24 @@ Create Walls (for testing collision)
   - In the "physics" section, press "F" to automatically apply the polygon for collision
 - Save `TileSet`
   - Click on dropdown menu in `TileSet` in the Inspector panel and save
+
+## Issue #1: Tiling
+
+### References
+
+### Notes
+
+Terrain
+- Used to store the data that tells Godot which tiles connect to one another
+
+### Steps
+
+Autotiling
+- Select `TileMapLayer`, Inspector > Terrain > Add Terrain
+- Select TileSet panel on bottom, select "Terrain" property, and select the terrain that was created
+- Select the tiles to be added to autotiling
+- Paint the terrain data on the tiles
+  - Avoid the edges
+  - Select all matching "terrain" in spritesheet, or else autotiling won't work properly
+- When using autotiling, select TileMap panel on the bottom and then click on terrain that you created and then click on "connect mode" and paint the tiles
+
