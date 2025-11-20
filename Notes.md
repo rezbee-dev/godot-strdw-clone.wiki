@@ -48,6 +48,7 @@ Create Walls (for testing collision)
 ## Issue #1: Tiling
 
 ### References
+- [DevWorm/YT - In Depth Tilemap tutorial](https://www.youtube.com/watch?v=ZutpG0_CYrQ)
 
 ### Notes
 
@@ -64,4 +65,8 @@ Autotiling
   - Avoid the edges
   - Select all matching "terrain" in spritesheet, or else autotiling won't work properly
 - When using autotiling, select TileMap panel on the bottom and then click on terrain that you created and then click on "connect mode" and paint the tiles
+
+Layering
+- In order to be able to place other sprites and tiles on top of one another, create `TileMapLayer` nodes as children
+  - The last child is displayed above the other `TileMapLayer` nodes
 
